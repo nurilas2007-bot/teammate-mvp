@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TEAMDER — Click. Match. Create.</title>
+  <!-- Шрифты: Unbounded для заголовков, Onest для текста (оба с кириллицей) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap">
+  <!-- ?v=12 — номер версии: при каждом обновлении сайта увеличиваем его,
+       чтобы браузеры не показывали старые файлы из своей памяти (кеша) -->
+  <link rel="stylesheet" href="../styles.css?v=12">
+</head>
+<body>
+<main>
+
+  <!-- ============ Главная ============ -->
+  <section class="screen home" id="home" hidden>
+    <div class="topbar spread">
+      <a class="logo" href="#home">TEAMDER<i class="logo-dot" aria-hidden="true"></i></a>
+      <a class="link" href="#data" id="home-data" hidden>My data</a>
+    </div>
+
+    <!-- Слоган «стикерами» -->
+    <p class="slogan" aria-label="Click. Match. Create.">
+      <span class="sticker s-lime">Click.</span>
+      <span class="sticker s-pink">Match.</span>
+      <span class="sticker s-sky">Create.</span>
+    </p>
+
+    <div class="stack-10">
+      <h1 class="hero">Teammates by skills, not by friendship</h1>
+      <p class="lead">Describe your course project. TEAMDER finds MNU students with the right skills and similar experience, and explains why they fit.</p>
+    </div>
+    <a class="btn btn-fun" id="home-start" href="#consent">Find teammates →</a>
+    <div class="tags center-row">
+      <span class="tag">10–15 minutes</span>
+      <span class="tag">no sign-up</span>
+      <span class="tag">MNU prototype</span>
+    </div>
+
+    <!-- Бегущая лента навыков (декоративная) -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Excel</span><span>Slide design</span><span>Public speaking</span><span>Data analysis</span><span>Canva / Figma</span><span>Surveys and interviews</span><span>Academic writing</span><span>Programming</span>
+        <span>Excel</span><span>Slide design</span><span>Public speaking</span><span>Data analysis</span><span>Canva / Figma</span><span>Surveys and interviews</span><span>Academic writing</span><span>Programming</span>
+      </div>
+    </div>
+
+    <!-- Пример карточки: стопка, как при свайпе -->
+    <figure class="example">
+      <div class="deck">
+        <div class="deck-back back-1" aria-hidden="true"></div>
+        <div class="deck-back back-2" aria-hidden="true"></div>
+        <span class="match-sticker" aria-hidden="true">Match!</span>
+        <article class="card rec deck-front" aria-label="Example of a candidate card">
+          <div class="rec-head">
+            <div class="ava" style="background:#FFB3D9" aria-hidden="true">A</div>
+            <div class="grow">
+              <h2 class="rec-name">Aigerim</h2>
+              <div class="hint">Year 2 · Finance</div>
+            </div>
+            <div id="home-ring"></div>
+          </div>
+          <div class="tags">
+            <span class="tag ai">AI: did very similar work</span>
+            <span class="tag hit">Excel and spreadsheets</span>
+            <span class="tag hit">role: analyst</span>
+            <span class="tag miss">closer to the deadline</span>
+          </div>
+          <div class="ai-note"><span class="ai-badge">AI</span><span>“Calculated liquidity ratios and built a summary table”: she has done financial analysis like your project</span></div>
+        </article>
+      </div>
+      <figcaption class="hint center">This is what a match looks like. In the prototype, all candidates are demo profiles.</figcaption>
+    </figure>
+
+    <div class="stack-10">
+      <h2 class="section-title">Sound familiar?</h2>
+      <div class="stats">
+        <div class="stat st-lime"><b>37<small>/47</small></b><span>students looked for teammates outside their circle at least twice in a year</span></div>
+        <div class="stat st-pink"><b>24<small>/47</small></b><span>put skills and task examples in their top 3 things to know about a teammate</span></div>
+        <div class="stat st-sky"><b>26<small>/47</small></b><span>put work habits in their top 3</span></div>
+      </div>
+      <p class="hint">Survey of 47 MNU students, years 1–4, 24.09.2026. This sample only, one university.</p>
+    </div>
+
+    <div class="stack-10">
+      <h2 class="section-title">How it works</h2>
+      <ol class="steps">
+        <li><b>Click: tell us about yourself</b><span>Skills, task examples, how you work and how much time you have.</span></li>
+        <li><b>Describe the project</b><span>What needs to be done, which skills are missing, when the deadline is.</span></li>
+        <li><b>Match: get your matches</b><span>AI reads candidates’ task examples and finds people who have done similar work. The quote is right on the card.</span></li>
+        <li><b>Create: agree and get to work</b><span>A first-conversation checklist: roles, draft deadlines, how you edit shared work.</span></li>
+      </ol>
+    </div>
+
+    <div class="stack-10">
+      <h2 class="section-title">What makes TEAMDER different</h2>
+      <ul class="pluses">
+        <li><b>No ratings and no GPA.</b> Only what people say about their own skills and experience.</li>
+        <li><b>Honest about gaps.</b> Every candidate has a “What we don’t know” section.</li>
+        <li><b>AI with evidence.</b> If the AI cannot quote the profile, its answer does not count.</li>
+      </ul>
+    </div>
+
+    <div class="final-cta">
+      <p class="final-title">Your team is already somewhere nearby.</p>
+      <a class="btn btn-fun" id="home-start-2" href="#consent">Find teammates →</a>
+    </div>
+    <p class="hint center">TEAMDER is a student project at MNU, Technopreneurship course. Not an official university service.</p>
+  </section>
+
+  <!-- ============ Экран 1. Согласие ============ -->
+  <section class="screen" id="consent" hidden>
+    <div class="topbar">
+      <a class="back" href="#home" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+      <a class="logo" href="#home">TEAMDER<i class="logo-dot" aria-hidden="true"></i></a>
+    </div>
+    <h1>Before you start</h1>
+    <div class="tags">
+      <span class="tag tag-lime">10–15 minutes</span>
+      <span class="tag">MNU student prototype</span>
+    </div>
+
+    <div class="card">
+      <h2>What we save</h2>
+      <ul>
+        <li>Year, major, skills and task examples</li>
+        <li>How you like to work and how much free time you have</li>
+        <li>Your project description</li>
+        <li>What you clicked on the site, so we can see if matching is easy to use</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>What we don’t save</h2>
+      <p>Name, email, phone, grades and GPA.</p>
+    </div>
+    <div class="card">
+      <h2>Where AI is used</h2>
+      <p>Your project description and candidates’ task examples are sent to the AI service Groq, which compares who has done similar work. Under Groq’s terms, requests are not stored. Don’t put names or contacts in your project description.</p>
+    </div>
+    <div class="card">
+      <h2>Who sees it and how to delete it</h2>
+      <p>Only the three-student project team. The report will contain only general findings. You can delete everything at any time: “My data” → “Delete”.</p>
+    </div>
+    <div class="note">All candidates on the site are made up for testing. No emails are sent to them.</div>
+
+    <label class="check">
+      <input type="checkbox" id="consent-check">
+      <span>I agree that my answers can be used in a student project</span>
+    </label>
+
+    <div class="bottom">
+      <button class="btn" id="consent-start" type="button" disabled>Start</button>
+      <p class="hint center">You can close the page if you don’t want to take part</p>
+    </div>
+  </section>
+
+  <!-- ============ Экран 2. Профиль: навыки ============ -->
+  <section class="screen" id="p1" hidden>
+    <div class="topbar">
+      <a class="back" href="#consent" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+      <div class="progress"><i class="on"></i><i></i><i></i></div>
+      <span class="step-count">1 / 3</span>
+    </div>
+    <h1>What you can do</h1>
+
+    <div>
+      <span class="label" id="year-label">Year</span>
+      <div class="segs" id="year" role="group" aria-labelledby="year-label">
+        <button type="button" class="seg" data-value="1" aria-pressed="false">1</button>
+        <button type="button" class="seg" data-value="2" aria-pressed="false">2</button>
+        <button type="button" class="seg" data-value="3" aria-pressed="false">3</button>
+        <button type="button" class="seg" data-value="4" aria-pressed="false">4</button>
+      </div>
+    </div>
+
+    <div>
+      <label class="label" for="major">Major</label>
+      <input class="field" id="major" type="text" maxlength="80" placeholder="For example, Finance" autocomplete="off">
+    </div>
+
+    <div>
+      <span class="label" id="skills-label">Skills</span>
+      <p class="hint under-label">Choose up to 5</p>
+      <!-- Кнопки навыков создаёт app.js из списка SKILLS в config.js -->
+      <div class="chips" id="skills" role="group" aria-labelledby="skills-label"></div>
+    </div>
+
+    <div class="stack-10">
+      <div>
+        <span class="label tight">Task examples</span>
+        <p class="hint">Optional, up to 3. Examples show what a person has actually done, which says more than a list of skills.</p>
+      </div>
+      <!-- Карточки примеров добавляет app.js -->
+      <div class="stack-10" id="examples"></div>
+      <button type="button" class="add" id="add-example">+ Add an example</button>
+    </div>
+
+    <p class="error" id="p1-error" role="alert" hidden></p>
+    <button class="btn bottom" type="button" id="p1-next">Next</button>
+  </section>
+
+  <!-- ============ Экран 3. Профиль: как работаю ============ -->
+  <section class="screen" id="p2" hidden>
+    <div class="topbar">
+      <a class="back" href="#p1" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+      <div class="progress"><i class="on"></i><i class="on"></i><i></i></div>
+      <span class="step-count">2 / 3</span>
+    </div>
+    <h1>How you work in a team</h1>
+
+    <div>
+      <span class="label" id="roles-label">Which roles suit you</span>
+      <div class="chips" id="roles" role="group" aria-labelledby="roles-label"></div>
+    </div>
+
+    <fieldset>
+      <legend class="label">When you usually do your part</legend>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="work_rhythm" value="gradually">Bit by bit, starting early</label>
+        <label class="opt"><input type="radio" name="work_rhythm" value="near_deadline">Closer to the deadline</label>
+        <label class="opt"><input type="radio" name="work_rhythm" value="mixed">It varies</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend class="label">How you prefer to communicate</legend>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="comm_pref" value="messages">Messages</label>
+        <label class="opt"><input type="radio" name="comm_pref" value="calls">Calls</label>
+        <label class="opt"><input type="radio" name="comm_pref" value="both">Both</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend class="label">Do you share drafts before the deadline?</legend>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="shares_drafts" value="true">Yes, I’m happy to discuss work in progress</label>
+        <label class="opt"><input type="radio" name="shares_drafts" value="false">I usually show the finished work</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend class="label">Your goal in the project</legend>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="goal" value="max_grade">Top grade</label>
+        <label class="opt"><input type="radio" name="goal" value="solid_pass">Pass with confidence</label>
+        <label class="opt"><input type="radio" name="goal" value="learn_skill">Learn something new</label>
+      </div>
+    </fieldset>
+
+    <p class="error" id="p2-error" role="alert" hidden></p>
+    <button class="btn bottom" type="button" id="p2-next">Next</button>
+  </section>
+
+  <!-- ============ Экран 4. Профиль: доступность ============ -->
+  <section class="screen" id="p3" hidden>
+    <div class="topbar">
+      <a class="back" href="#p2" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+      <div class="progress"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      <span class="step-count">3 / 3</span>
+    </div>
+    <h1>How much time you have</h1>
+
+    <div>
+      <span class="label" id="hours-label">Hours per week for the project</span>
+      <div class="stepper" role="group" aria-labelledby="hours-label">
+        <button type="button" class="step" id="hours-minus" aria-label="Less">−</button>
+        <output class="step-value" id="hours" aria-live="polite">5</output>
+        <button type="button" class="step" id="hours-plus" aria-label="More">+</button>
+      </div>
+    </div>
+
+    <div>
+      <label class="label" for="until">Available until</label>
+      <input class="field" id="until" type="date">
+      <p class="hint">For example, until the end of the semester or the exams</p>
+    </div>
+
+    <div class="note">No contact details needed at this stage: nobody but the project team will see your profile.</div>
+
+    <p class="error" id="p3-error" role="alert" hidden></p>
+    <button class="btn bottom" type="button" id="p3-save">Save profile</button>
+  </section>
+
+  <!-- ============ Экран 5. Проект ============ -->
+  <section class="screen" id="project" hidden>
+    <div class="topbar">
+      <a class="back" href="#p3" aria-label="Back to profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+      <span class="tag tag-lime">Profile saved</span>
+      <a class="link push-right" href="#data">My data</a>
+    </div>
+
+    <div class="stack-6">
+      <h1>What project are you looking for people for</h1>
+      <p class="hint">We will find candidates based on this description</p>
+    </div>
+
+    <div>
+      <label class="label" for="pr-title">Title</label>
+      <input class="field" id="pr-title" type="text" maxlength="120" placeholder="For example, Financial analysis of a company" autocomplete="off">
+    </div>
+
+    <div>
+      <label class="label" for="pr-course">Course (subject)</label>
+      <input class="field" id="pr-course" type="text" maxlength="120" placeholder="For example, Corporate Finance" autocomplete="off">
+    </div>
+
+    <div>
+      <label class="label" for="pr-desc">What needs to be done</label>
+      <p class="hint under-label">The AI compares candidates’ experience with this description: 1–2 sentences</p>
+      <textarea class="field" id="pr-desc" rows="3" maxlength="1000" placeholder="For example: analyse a company’s financial statements and make a presentation with conclusions"></textarea>
+    </div>
+
+    <div>
+      <span class="label" id="pr-skills-label">Which skills are missing</span>
+      <!-- Кнопки создаёт app.js из списка SKILLS в config.js -->
+      <div class="chips" id="pr-skills" role="group" aria-labelledby="pr-skills-label"></div>
+      <button type="button" class="more" id="pr-skills-more">Show all skills</button>
+    </div>
+
+    <div>
+      <span class="label" id="pr-roles-label">Which roles you need</span>
+      <div class="chips" id="pr-roles" role="group" aria-labelledby="pr-roles-label"></div>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <label class="label" for="pr-deadline">Deadline</label>
+        <input class="field" id="pr-deadline" type="date">
+      </div>
+      <div>
+        <label class="label" for="pr-hours">Hours per week</label>
+        <input class="field" id="pr-hours" type="number" inputmode="numeric" min="1" max="40" value="5">
+      </div>
+    </div>
+
+    <div>
+      <label class="label" for="pr-size">Team size</label>
+      <input class="field" id="pr-size" type="number" inputmode="numeric" min="2" max="15" value="4">
+    </div>
+
+    <p class="hint" id="pr-from-profile"></p>
+
+    <p class="error" id="pr-error" role="alert" hidden></p>
+    <button class="btn bottom" type="button" id="pr-save">Find teammates</button>
+  </section>
+
+  <!-- ============ Экран 6. Рекомендации ============ -->
+  <section class="screen" id="recs" hidden>
+    <div class="topbar spread">
+      <a class="logo" href="#home">TEAMDER<i class="logo-dot" aria-hidden="true"></i></a>
+      <a class="link" href="#data">My data</a>
+    </div>
+
+    <div class="stack-10">
+      <h1>Your people<br>for the project</h1>
+      <div class="tags">
+        <span class="tag" id="recs-project"></span>
+        <span class="tag" id="recs-count"></span>
+        <span class="tag tag-sky">all are demo</span>
+      </div>
+      <a class="link-small" href="#project">Edit project</a>
+    </div>
+
+    <!-- Раскрывающееся объяснение, как считается подбор -->
+    <details class="how" id="how">
+      <summary>How matching works</summary>
+      <p>We compare each candidate’s profile with your project. 100 points in total:</p>
+      <ul>
+        <li><b>Skills: 30.</b> What share of the needed skills they have</li>
+        <li><b>Experience (AI): 20.</b> The AI reads the candidate’s task examples and compares them with the project description: have they done something similar</li>
+        <li><b>Time: 20.</b> Enough hours per week and available until the deadline</li>
+        <li><b>Role: 10.</b> Do they want a role you need</li>
+        <li><b>Work rhythm: 10.</b> Early or closer to the deadline, like you</li>
+        <li><b>Goal: 5.</b> Same goal in the project</li>
+        <li><b>Contact: 5.</b> Preferred way to communicate</li>
+      </ul>
+      <p>The AI must give an exact quote from the candidate’s example. If the quote is not in the profile, we ignore its answer.</p>
+      <p>We only show people who are looking for a team and have at least one needed skill. Points show the match with the project, not a rating of the person.</p>
+    </details>
+
+    <!-- «Собери мне команду»: состав — по навыкам, объяснение — ИИ -->
+    <section class="team-box" id="team-box" hidden>
+      <div class="team-cta" id="team-cta">
+        <p class="team-cta-title">Don’t want to pick one by one?</p>
+        <p>The AI builds a team that covers the needed skills together and explains who does what.</p>
+        <button class="btn btn-fun" type="button" id="team-build">Build my team</button>
+      </div>
+      <div class="ai-loading" id="team-loading" role="status" hidden>
+        <span class="spinner" aria-hidden="true"></span>
+        <span>The AI is building a team…</span>
+      </div>
+      <article class="card team-card" id="team-card" hidden>
+        <div class="team-head">
+          <h2><span class="ai-badge">AI</span> Your team</h2>
+          <span class="tag tag-lime" id="team-cover"></span>
+        </div>
+        <p class="team-summary" id="team-summary"></p>
+        <div class="stack-10" id="team-members"></div>
+        <div class="unk" id="team-missing" hidden></div>
+        <div class="team-risks" id="team-risks-box" hidden>
+          <b>Things to consider</b>
+          <ul id="team-risks"></ul>
+        </div>
+        <p class="hint" id="team-note">Members are chosen by the skills in their profiles; the explanation is by AI. AI can make mistakes: check the quotes against the profiles.</p>
+      </article>
+    </section>
+
+    <div class="ai-loading" id="recs-loading" role="status" hidden>
+      <span class="spinner" aria-hidden="true"></span>
+      <span>The AI is reading candidates’ task examples…</span>
+    </div>
+    <div class="note" id="recs-ai-off" hidden>The AI did not answer this time, so experience from task examples is not scored. Matching uses the profiles only.</div>
+
+    <!-- Карточки кандидатов создаёт app.js -->
+    <div class="stack-18" id="recs-list"></div>
+
+    <div class="card" id="recs-empty" hidden>
+      <h2>Nobody fits yet</h2>
+      <p>None of the candidates has the skills you need. Try choosing other skills for the project.</p>
+      <a class="btn" href="#project">Edit project</a>
+    </div>
+
+    <p class="hint center" id="recs-legend">Black tags match your project, pink ones differ. People filled in their own data.</p>
+    <p class="error" id="recs-error" role="alert" hidden></p>
+  </section>
+
+  <!-- ============ Экран 7. Карточка кандидата ============ -->
+  <section class="screen" id="candidate" hidden>
+    <div class="topbar">
+      <a class="back" href="#recs" aria-label="Back to the list"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+      <span class="strong">Back to list</span>
+    </div>
+
+    <div class="cand-head">
+      <div class="stack-6 grow">
+        <span class="badge">DEMO PROFILE</span>
+        <h1 id="cand-name"></h1>
+        <span class="hint" id="cand-sub"></span>
+      </div>
+      <div id="cand-ring"></div>
+    </div>
+
+    <div class="card">
+      <h2>What the match is made of</h2>
+      <div class="stack-10" id="cand-parts"></div>
+      <p class="hint">Points show the match with your project, not a rating of the person.</p>
+    </div>
+
+    <div class="card card-ai" id="cand-ai">
+      <h2><span class="ai-badge">AI</span> What the AI noticed</h2>
+      <p id="cand-ai-reason"></p>
+      <blockquote class="ai-quote" id="cand-ai-quote"></blockquote>
+      <p class="hint">AI can make mistakes: check the quote against the example below.</p>
+    </div>
+
+    <div class="card">
+      <h2>What they have done</h2>
+      <div id="cand-examples"></div>
+    </div>
+
+    <div class="card">
+      <h2>How they work</h2>
+      <div class="tags" id="cand-facts"></div>
+    </div>
+
+    <div class="warn">
+      <h2>What we don’t know</h2>
+      <ul id="cand-unknowns"></ul>
+    </div>
+
+    <a class="btn bottom" id="cand-prepare" href="#recs">Prepare for the conversation</a>
+  </section>
+
+  <!-- ============ Экран 8. Чек-лист и письмо ============ -->
+  <section class="screen" id="talk" hidden>
+    <div class="topbar">
+      <a class="back" id="talk-back" href="#recs" aria-label="Back to profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+      <span class="strong" id="talk-name"></span>
+    </div>
+
+    <div class="stack-6">
+      <h1>What to discuss in your first conversation</h1>
+      <p class="hint">Based on interviews with MNU students about past group projects</p>
+    </div>
+
+    <!-- Пункты чек-листа. Отметки — только для тебя, мы сохраняем лишь их количество -->
+    <div class="card checklist" id="checklist">
+      <label class="item"><input type="checkbox"><span>Who takes which role and who puts the final work together</span></label>
+      <label class="item"><input type="checkbox"><span>The main idea and data sources, before splitting the tasks</span></label>
+      <label class="item"><input type="checkbox"><span>An interim deadline for drafts, not just the final one</span></label>
+      <label class="item"><input type="checkbox"><span>Where you talk and how fast you reply</span></label>
+      <label class="item"><input type="checkbox"><span>How you edit shared work: discuss first, then change someone else’s text</span></label>
+      <label class="item"><input type="checkbox"><span>What happens if someone falls behind: warn the team early</span></label>
+    </div>
+
+    <div class="card card-sky">
+      <h2>Email to their student address</h2>
+      <div>
+        <div class="k">To</div>
+        <div id="mail-to"></div>
+      </div>
+      <div>
+        <div class="k">Subject</div>
+        <div id="mail-subject"></div>
+      </div>
+      <div>
+        <label class="k" for="mail-body">Text: you can edit it</label>
+        <textarea class="field" id="mail-body" rows="6" maxlength="1500"></textarea>
+      </div>
+    </div>
+
+    <div class="bottom">
+      <button class="btn" type="button" id="mail-app">Write an email</button>
+      <button class="btn-outline" type="button" id="mail-web">Open Outlook in the browser</button>
+    </div>
+  </section>
+
+  <!-- ============ Мои данные ============ -->
+  <section class="screen" id="data" hidden>
+    <div class="topbar">
+      <a class="back" href="#project" id="data-back" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+    </div>
+    <h1>My data</h1>
+    <div class="card">
+      <h2>What is saved from this device</h2>
+      <ul id="data-list"></ul>
+      <p class="hint">We don’t have your name, email or phone. You are known only by a random number for this device.</p>
+    </div>
+    <div class="card card-pink">
+      <h2>Delete everything</h2>
+      <p>We will erase your profile, project and all activity from this device. This cannot be undone.</p>
+      <button class="btn-danger" type="button" id="delete-data">Delete my data</button>
+    </div>
+    <p class="error" id="data-error" role="alert" hidden></p>
+    <p class="hint">Questions about your data: write to the project team at [TEAM CONTACT]</p>
+  </section>
+
+</main>
+
+<!-- Окно после «Написать» для демо-кандидата -->
+<dialog class="sheet" id="demo-dialog" aria-labelledby="demo-title">
+  <div class="sheet-handle" aria-hidden="true"></div>
+  <span class="badge">DEMO PROFILE</span>
+  <h1 id="demo-title">The email won’t be sent</h1>
+  <p id="demo-text"></p>
+
+  <div>
+    <label class="label" for="why" id="why-label">Why did you choose this person?</label>
+    <textarea class="field" id="why" rows="3" maxlength="600" placeholder="For example: they have the right skills and have done similar tasks"></textarea>
+  </div>
+  <div>
+    <label class="label" for="missing">What information was missing to decide?</label>
+    <textarea class="field" id="missing" rows="3" maxlength="600" placeholder="For example: I can’t see how they take criticism"></textarea>
+  </div>
+  <p class="hint">Don’t write real people’s names: the project team reads the answers.</p>
+
+  <button class="btn" type="button" id="answer-send">Send answer</button>
+  <button class="link-button" type="button" id="answer-skip">Skip</button>
+</dialog>
+
+<!-- Всплывающее сообщение внизу экрана -->
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<!-- Порядок важен: сначала настройки, потом код, который их использует -->
+<script src="config.js?v=12"></script>
+<script src="src/state.js?v=12"></script>
+<script src="src/db.js?v=12"></script>
+<script src="src/scoring.js?v=12"></script>
+<script src="src/app.js?v=12"></script>
+</body>
+</html>
