@@ -1,0 +1,581 @@
+{
+  "_note": "SYNTHETIC: all profiles are made up for the prototype test. Any resemblance to real people is coincidental. Addresses on example.com do not exist.",
+  "candidates": [
+    {
+      "id": "c01",
+      "is_synthetic": true,
+      "name": "Aigerim",
+      "year": 2,
+      "major": "Finance",
+      "skills": [
+        "Excel and spreadsheets",
+        "Financial calculations",
+        "Data analysis"
+      ],
+      "task_examples": [
+        {
+          "task": "Course project on financial analysis",
+          "did": "Calculated liquidity ratios and built a summary table"
+        },
+        {
+          "task": "Investment presentation",
+          "did": "Collected data on three companies and built charts"
+        }
+      ],
+      "preferred_roles": [
+        "Analyst"
+      ],
+      "work_rhythm": "gradually",
+      "comm_pref": "messages",
+      "shares_drafts": true,
+      "goal": "max_grade",
+      "looking_for_team": true,
+      "hours_per_week": 6,
+      "available_until": "2027-02-10",
+      "contact": {
+        "type": "email",
+        "value": "aigerim.demo@example.com"
+      }
+    },
+    {
+      "id": "c02",
+      "is_synthetic": true,
+      "name": "Timur",
+      "year": 3,
+      "major": "Management",
+      "skills": [
+        "Public speaking",
+        "Slide design",
+        "Marketing research"
+      ],
+      "task_examples": [
+        {
+          "task": "Operations management case",
+          "did": "Defended our solution to the instructor and answered questions"
+        }
+      ],
+      "preferred_roles": [
+        "Speaker",
+        "Coordinator"
+      ],
+      "work_rhythm": "near_deadline",
+      "comm_pref": "calls",
+      "shares_drafts": false,
+      "goal": "solid_pass",
+      "looking_for_team": true,
+      "hours_per_week": 4,
+      "available_until": "2027-01-31",
+      "contact": {
+        "type": "email",
+        "value": "timur.demo@example.com"
+      }
+    },
+    {
+      "id": "c03",
+      "is_synthetic": true,
+      "name": "Dana",
+      "year": 1,
+      "major": "Psychology",
+      "skills": [
+        "Surveys and interviews",
+        "Academic writing"
+      ],
+      "task_examples": [],
+      "preferred_roles": [
+        "Researcher",
+        "Writer"
+      ],
+      "work_rhythm": "gradually",
+      "comm_pref": "both",
+      "shares_drafts": true,
+      "goal": "learn_skill",
+      "looking_for_team": true,
+      "hours_per_week": 8,
+      "available_until": "2027-02-20",
+      "contact": {
+        "type": "email",
+        "value": "dana.demo@example.com"
+      }
+    },
+    {
+      "id": "c04",
+      "is_synthetic": true,
+      "name": "Yerlan",
+      "year": 4,
+      "major": "Law",
+      "skills": [
+        "Legal analysis",
+        "Finding sources",
+        "Academic writing"
+      ],
+      "task_examples": [
+        {
+          "task": "Moot court in civil law",
+          "did": "Found case law and wrote our side's position"
+        },
+        {
+          "task": "Essay on constitutional law",
+          "did": "Found and checked 15 sources"
+        }
+      ],
+      "preferred_roles": [
+        "Researcher",
+        "Writer"
+      ],
+      "work_rhythm": "mixed",
+      "comm_pref": "messages",
+      "shares_drafts": true,
+      "goal": "max_grade",
+      "looking_for_team": true,
+      "hours_per_week": 5,
+      "available_until": "2027-02-05",
+      "contact": {
+        "type": "email",
+        "value": "erlan.demo@example.com"
+      }
+    },
+    {
+      "id": "c05",
+      "is_synthetic": true,
+      "name": "Kamila",
+      "year": 2,
+      "major": "Marketing",
+      "skills": [
+        "Canva / Figma",
+        "Slide design",
+        "Video editing"
+      ],
+      "task_examples": [
+        {
+          "task": "Promotion plan for a coffee shop",
+          "did": "Designed the presentation and social media post mock-ups"
+        }
+      ],
+      "preferred_roles": [
+        "Designer"
+      ],
+      "work_rhythm": "gradually",
+      "comm_pref": "messages",
+      "shares_drafts": true,
+      "goal": "solid_pass",
+      "looking_for_team": true,
+      "hours_per_week": 5,
+      "available_until": "2027-01-15",
+      "contact": {
+        "type": "email",
+        "value": "kamila.demo@example.com"
+      }
+    },
+    {
+      "id": "c06",
+      "is_synthetic": true,
+      "name": "Arman",
+      "year": 3,
+      "major": "Accounting and Audit",
+      "skills": [
+        "Excel and spreadsheets",
+        "Financial calculations"
+      ],
+      "task_examples": [
+        {
+          "task": "Audit case",
+          "did": "Checked the team's calculations and found a mismatch between periods"
+        }
+      ],
+      "preferred_roles": [
+        "Analyst"
+      ],
+      "work_rhythm": "near_deadline",
+      "comm_pref": "messages",
+      "shares_drafts": false,
+      "goal": "solid_pass",
+      "looking_for_team": true,
+      "hours_per_week": 3,
+      "available_until": "2027-02-10",
+      "contact": {
+        "type": "email",
+        "value": "arman.demo@example.com"
+      }
+    },
+    {
+      "id": "c07",
+      "is_synthetic": true,
+      "name": "Zhanel",
+      "year": 3,
+      "major": "Translation Studies",
+      "skills": [
+        "Translation EN↔RU",
+        "Text editing",
+        "Video editing"
+      ],
+      "task_examples": [
+        {
+          "task": "Subtitles for an English-language video",
+          "did": "Translated half of the text and checked the terminology"
+        },
+        {
+          "task": "Article translation for a course",
+          "did": "Proofread and edited the final text"
+        }
+      ],
+      "preferred_roles": [
+        "Writer"
+      ],
+      "work_rhythm": "gradually",
+      "comm_pref": "both",
+      "shares_drafts": true,
+      "goal": "max_grade",
+      "looking_for_team": true,
+      "hours_per_week": 6,
+      "available_until": "2027-02-15",
+      "contact": {
+        "type": "email",
+        "value": "zhanel.demo@example.com"
+      }
+    },
+    {
+      "id": "c08",
+      "is_synthetic": true,
+      "name": "Ruslan",
+      "year": 2,
+      "major": "Information Systems",
+      "skills": [
+        "Programming",
+        "Data analysis",
+        "Excel and spreadsheets"
+      ],
+      "task_examples": [
+        {
+          "task": "Website for a web development course",
+          "did": "Built the form and connected the database"
+        }
+      ],
+      "preferred_roles": [
+        "Analyst"
+      ],
+      "work_rhythm": "mixed",
+      "comm_pref": "messages",
+      "shares_drafts": true,
+      "goal": "learn_skill",
+      "looking_for_team": true,
+      "hours_per_week": 10,
+      "available_until": "2027-02-20",
+      "contact": {
+        "type": "email",
+        "value": "ruslan.demo@example.com"
+      }
+    },
+    {
+      "id": "c09",
+      "is_synthetic": true,
+      "name": "Aliya",
+      "year": 4,
+      "major": "International Relations",
+      "skills": [
+        "Public speaking",
+        "Finding sources",
+        "Academic writing"
+      ],
+      "task_examples": [
+        {
+          "task": "Model UN",
+          "did": "Prepared the delegation's position and spoke in the debates"
+        }
+      ],
+      "preferred_roles": [
+        "Speaker",
+        "Researcher"
+      ],
+      "work_rhythm": "gradually",
+      "comm_pref": "calls",
+      "shares_drafts": true,
+      "goal": "max_grade",
+      "looking_for_team": true,
+      "hours_per_week": 4,
+      "available_until": "2027-01-20",
+      "contact": {
+        "type": "email",
+        "value": "aliya.demo@example.com"
+      }
+    },
+    {
+      "id": "c10",
+      "is_synthetic": true,
+      "name": "Dauren",
+      "year": 1,
+      "major": "Management",
+      "skills": [
+        "Excel and spreadsheets",
+        "Public speaking"
+      ],
+      "task_examples": [],
+      "preferred_roles": [
+        "Coordinator"
+      ],
+      "work_rhythm": "near_deadline",
+      "comm_pref": "both",
+      "shares_drafts": false,
+      "goal": "solid_pass",
+      "looking_for_team": true,
+      "hours_per_week": 7,
+      "available_until": "2027-02-10",
+      "contact": {
+        "type": "email",
+        "value": "dauren.demo@example.com"
+      }
+    },
+    {
+      "id": "c11",
+      "is_synthetic": true,
+      "name": "Inkar",
+      "year": 3,
+      "major": "Psychology",
+      "skills": [
+        "Data analysis",
+        "Surveys and interviews",
+        "Academic writing"
+      ],
+      "task_examples": [
+        {
+          "task": "Survey on academic stress",
+          "did": "Wrote the questions and processed the answers in a spreadsheet"
+        },
+        {
+          "task": "Research methods report",
+          "did": "Wrote the results section"
+        }
+      ],
+      "preferred_roles": [
+        "Researcher",
+        "Analyst"
+      ],
+      "work_rhythm": "gradually",
+      "comm_pref": "messages",
+      "shares_drafts": true,
+      "goal": "max_grade",
+      "looking_for_team": true,
+      "hours_per_week": 5,
+      "available_until": "2027-02-05",
+      "contact": {
+        "type": "email",
+        "value": "inkar.demo@example.com"
+      }
+    },
+    {
+      "id": "c12",
+      "is_synthetic": true,
+      "name": "Assel",
+      "year": 2,
+      "major": "Marketing",
+      "skills": [
+        "Marketing research",
+        "Surveys and interviews",
+        "Slide design"
+      ],
+      "task_examples": [
+        {
+          "task": "Target audience research for a brand",
+          "did": "Ran 6 interviews and summarised the findings"
+        }
+      ],
+      "preferred_roles": [
+        "Researcher",
+        "Coordinator"
+      ],
+      "work_rhythm": "mixed",
+      "comm_pref": "both",
+      "shares_drafts": true,
+      "goal": "solid_pass",
+      "looking_for_team": true,
+      "hours_per_week": 4,
+      "available_until": "2027-01-31",
+      "contact": {
+        "type": "email",
+        "value": "asel.demo@example.com"
+      }
+    },
+    {
+      "id": "c13",
+      "is_synthetic": true,
+      "name": "Nurlan",
+      "year": 4,
+      "major": "Finance",
+      "skills": [
+        "Financial calculations",
+        "Excel and spreadsheets",
+        "Public speaking"
+      ],
+      "task_examples": [
+        {
+          "task": "Company valuation",
+          "did": "Built a discounted cash flow model"
+        }
+      ],
+      "preferred_roles": [
+        "Analyst",
+        "Speaker"
+      ],
+      "work_rhythm": "gradually",
+      "comm_pref": "calls",
+      "shares_drafts": true,
+      "goal": "max_grade",
+      "looking_for_team": false,
+      "hours_per_week": 2,
+      "available_until": "2027-02-10",
+      "contact": {
+        "type": "email",
+        "value": "nurlan.demo@example.com"
+      }
+    },
+    {
+      "id": "c14",
+      "is_synthetic": true,
+      "name": "Karina",
+      "year": 1,
+      "major": "Linguistics",
+      "skills": [
+        "Translation EN↔RU",
+        "Canva / Figma"
+      ],
+      "task_examples": [],
+      "preferred_roles": [
+        "Designer",
+        "Writer"
+      ],
+      "work_rhythm": "gradually",
+      "comm_pref": "messages",
+      "shares_drafts": true,
+      "goal": "learn_skill",
+      "looking_for_team": true,
+      "hours_per_week": 6,
+      "available_until": "2027-02-20",
+      "contact": {
+        "type": "email",
+        "value": "karina.demo@example.com"
+      }
+    },
+    {
+      "id": "c15",
+      "is_synthetic": true,
+      "name": "Bekzat",
+      "year": 3,
+      "major": "Law",
+      "skills": [
+        "Legal analysis",
+        "Public speaking"
+      ],
+      "task_examples": [
+        {
+          "task": "Criminal law debate",
+          "did": "Prepared arguments and answered the opponents' questions"
+        }
+      ],
+      "preferred_roles": [
+        "Speaker"
+      ],
+      "work_rhythm": "near_deadline",
+      "comm_pref": "calls",
+      "shares_drafts": false,
+      "goal": "max_grade",
+      "looking_for_team": true,
+      "hours_per_week": 3,
+      "available_until": "2027-01-10",
+      "contact": {
+        "type": "email",
+        "value": "bekzat.demo@example.com"
+      }
+    },
+    {
+      "id": "c16",
+      "is_synthetic": true,
+      "name": "Dilyara",
+      "year": 2,
+      "major": "Management",
+      "skills": [
+        "Text editing",
+        "Academic writing",
+        "Finding sources"
+      ],
+      "task_examples": [
+        {
+          "task": "Group essay on business ethics",
+          "did": "Merged everyone's parts into one text and made the style consistent"
+        }
+      ],
+      "preferred_roles": [
+        "Writer",
+        "Coordinator"
+      ],
+      "work_rhythm": "gradually",
+      "comm_pref": "messages",
+      "shares_drafts": true,
+      "goal": "solid_pass",
+      "looking_for_team": true,
+      "hours_per_week": 5,
+      "available_until": "2027-02-10",
+      "contact": {
+        "type": "email",
+        "value": "dilyara.demo@example.com"
+      }
+    },
+    {
+      "id": "c17",
+      "is_synthetic": true,
+      "name": "Miras",
+      "year": 4,
+      "major": "Information Systems",
+      "skills": [
+        "Programming",
+        "Canva / Figma",
+        "Video editing"
+      ],
+      "task_examples": [
+        {
+          "task": "Mobile app prototype",
+          "did": "Drew the screens in Figma and built a clickable prototype"
+        }
+      ],
+      "preferred_roles": [
+        "Designer"
+      ],
+      "work_rhythm": "mixed",
+      "comm_pref": "messages",
+      "shares_drafts": true,
+      "goal": "max_grade",
+      "looking_for_team": true,
+      "hours_per_week": 4,
+      "available_until": "2027-01-25",
+      "contact": {
+        "type": "email",
+        "value": "miras.demo@example.com"
+      }
+    },
+    {
+      "id": "c18",
+      "is_synthetic": true,
+      "name": "Sabina",
+      "year": 1,
+      "major": "Accounting and Audit",
+      "skills": [
+        "Excel and spreadsheets",
+        "Text editing"
+      ],
+      "task_examples": [],
+      "preferred_roles": [
+        "Analyst",
+        "Writer"
+      ],
+      "work_rhythm": "gradually",
+      "comm_pref": "both",
+      "shares_drafts": true,
+      "goal": "max_grade",
+      "looking_for_team": true,
+      "hours_per_week": 5,
+      "available_until": "2027-02-20",
+      "contact": {
+        "type": "email",
+        "value": "sabina.demo@example.com"
+      }
+    }
+  ]
+}
